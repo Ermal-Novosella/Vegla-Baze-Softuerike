@@ -6,7 +6,6 @@
    $$\text{kWh} = \frac{\text{Fuqia (W)} \times \text{Orë/ditë} \times \text{Ditë}}{1000}$$
 3. **Përllogaritja e kostos** — Shumëzimi i konsumit total mujor (`kWh`) me çmimin/tarifën për kWh.
 4. **Krahasimi i konsumit mujor** — Llogaritja e diferencës absolute (`kWh`) dhe ndryshimit përqindor (`%`) kundrejt muajit paraardhës.
-5. ## Struktura e direktorive
 
 smart-energy-monitor/
 ├── .gitignore
@@ -26,12 +25,12 @@ smart-energy-monitor/
 
 | Anëtari | Përgjegjësia | Skedarët | Dega (`branch`) e rekomanduar |
 | :--- | :--- | :--- | :--- |
-| **Anëtari 1** | Regjistrimi dhe listimi i pajisjeve | `include/device.hpp`, `src/device.cpp` | `feature/device-registration` |
-| **Anëtari 2** | Llogaritja e konsumit mujor në kWh | `include/energy.hpp`, `src/energy.cpp` | `feature/energy-kwh` |
-| **Anëtari 3** | Përllogaritja e kostos totale | `include/cost.hpp`, `src/cost.cpp` | `feature/cost-calculation` |
-| **Anëtari 4** | Krahasimi mujor dhe raporti i ndryshimit | `include/comparison.hpp`, `src/comparison.cpp` | `feature/monthly-comparison` |
+| **Erblin Kelmendi** | Regjistrimi dhe listimi i pajisjeve | `include/device.hpp`, `src/device.cpp` | `feature/device-registration` |
+| **Ermal Novosella** | Llogaritja e konsumit mujor në kWh | `include/energy.hpp`, `src/energy.cpp` | `feature/energy-kwh` |
+| **Erblin Shabani** | Përllogaritja e kostos totale | `include/cost.hpp`, `src/cost.cpp` | `feature/cost-calculation` |
+| **Ergent Rama** | Krahasimi mujor dhe raporti i ndryshimit | `include/comparison.hpp`, `src/comparison.cpp` | `feature/monthly-comparison` |
 
-> **Integrimi (`src/main.cpp`):** Koordinon menunë dhe lidh të 4 modulet pasi degët përkatëse të jenë rishikuar dhe bashkuar (`merge`) në `main`.
+> **Integrimi |**Erblin Shabani**|(`src/main.cpp`):** Koordinon menunë dhe lidh të 4 modulet pasi degët përkatëse të jenë rishikuar dhe bashkuar (`merge`) në `main`.
 > ## Rrjedha e punës në Git & GitHub
 
 1. **Klononi repository-n** dhe sigurohuni që jeni në `main` të përditësuar:
@@ -40,7 +39,7 @@ smart-energy-monitor/
    cd smart-energy-monitor
    git pull origin main
    ```
-2. **Krijoni degën tuaj** (p.sh. Anëtari 2):
+2. **Krijoni degën tuaj**:
    ```bash
    git checkout -b feature/energy-kwh
    ```
